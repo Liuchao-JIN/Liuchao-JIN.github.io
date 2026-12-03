@@ -87,13 +87,6 @@ redirect_from:
       </div>
     </li>
     <li class="cv-timeline__item">
-      <div class="cv-timeline__date">May 2026 - Aug 2026</div>
-      <div class="cv-timeline__body">
-        <h3>Visiting Scholar</h3>
-        <p class="cv-card-subtitle"><a href="https://en.ustc.edu.cn/" target="_blank" rel="noopener">University of Science and Technology of China</a></p>
-      </div>
-    </li>
-    <li class="cv-timeline__item">
       <div class="cv-timeline__date">Aug 2024 - Jul 2026</div>
       <div class="cv-timeline__body">
         <h3>Visiting Scholar</h3>
